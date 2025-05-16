@@ -34,14 +34,12 @@ PokeIndex is a web/mobile application that allows users to:
 
 ## 🧱 Tech Stack
 
-> _(Adjust depending on your tech choices)_
-
-- **Frontend**: Angular (with Signal-based architecture)
-- **Backend**: Node.js / NestJS
+- **Frontend**: Angular
+- **Backend**: Java Spring Boot
 - **Database**: MongoDB / PostgreSQL
-- **Authentication**: Firebase Auth / OAuth
-- **Styling**: TailwindCSS
-- **Hosting**: Vercel / Firebase / AWS
+- **Authentication**: Oauth / JWT
+- **Styling**: TBD
+- **Hosting**: AWS
 
 ---
 
