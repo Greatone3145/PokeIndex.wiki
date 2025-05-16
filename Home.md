@@ -88,5 +88,5 @@ We’re in early development and open to feedback, testers, and contributors!
 Have questions or want to connect?
 
 - 📧 Email: pokeindex@yourdomain.com  
-- 🐙 GitHub: [github.com/Greatone3145/pokeindex](https://github.com/yourname/pokeindex)  
+- 🐙 GitHub: [github.com/Greatone3145/pokeindex](https://github.com/Greatone3145/pokeindex)  
 - 💬 Discord: [Invite link if available]
